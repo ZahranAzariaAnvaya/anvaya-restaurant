@@ -1,0 +1,8 @@
+table,issue,before_count,after_count,method
+orders,ID pesanan duplikat,10,0,Pertahankan salinan pertama dari baris identik
+order_items,ID rincian duplikat,13,0,Pertahankan salinan pertama dari baris identik
+orders,Format status tidak konsisten,14,0,Hilangkan spasi luar dan seragamkan kapitalisasi
+orders,Metode bayar pesanan selesai kosong,12,0,Gunakan kategori Tidak tercatat agar frekuensi metode riil tidak terdistorsi
+orders,Format waktu pemesanan tidak konsisten,9,0,Ubah kedua format tanggal menjadi ISO 8601
+orders,Durasi persiapan tidak cocok dengan waktu kejadian,5,0,Hitung kembali menit dari waktu pesanan masuk sampai siap
+order_items,Harga satuan berformat teks rupiah,11,0,"Buang awalan Rp dan pemisah ribuan, lalu ubah ke integer"

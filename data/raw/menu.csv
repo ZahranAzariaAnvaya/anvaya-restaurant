@@ -1,0 +1,13 @@
+menu_id,menu_name,category,station,unit_price_idr,unit_food_cost_idr,base_prep_minutes
+MNU-01,Nasi Ayam Lado Hijau,Makanan utama,Goreng,29000,11193,12
+MNU-02,Nasi Rendang Sapi,Makanan utama,Gulai,34000,28292,15
+MNU-03,Nasi Ikan Bakar,Makanan utama,Bakar,36000,15994,18
+MNU-04,Nasi Gulai Ayam,Makanan utama,Gulai,30000,12603,13
+MNU-05,Nasi Tempe Balado,Makanan utama,Goreng,23000,7566,10
+MNU-06,Tempe Mendoan,Camilan,Goreng,15000,3894,8
+MNU-07,Bakwan Sayur,Camilan,Goreng,14000,3413,8
+MNU-08,Es Teh Manis,Minuman,Bar,8000,840,5
+MNU-09,Es Jeruk Peras,Minuman,Bar,12000,4988,6
+MNU-10,Kopi Seduh,Minuman,Bar,14000,3176,7
+MNU-11,Pisang Goreng,Pencuci mulut,Goreng,16000,3988,9
+MNU-12,Puding Santan,Pencuci mulut,Bar,15000,5507,5

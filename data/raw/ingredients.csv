@@ -1,0 +1,17 @@
+ingredient_id,ingredient_name,ingredient_category,unit_cost_idr_per_g
+BHN-01,Beras,Bahan pokok,16
+BHN-02,Ayam,Protein,42
+BHN-03,Daging sapi,Protein,144
+BHN-04,Ikan,Protein,61
+BHN-05,Tempe,Protein,22
+BHN-06,Cabai,Bumbu,68
+BHN-07,Santan,Dairy dan santan,33
+BHN-08,Sayuran,Sayur dan buah,27
+BHN-09,Tepung,Bahan pokok,15
+BHN-10,Minyak,Bahan pokok,23
+BHN-11,Teh,Minuman,100
+BHN-12,Jeruk,Sayur dan buah,25
+BHN-13,Gula,Bahan pokok,17
+BHN-14,Kopi,Minuman,190
+BHN-15,Pisang,Sayur dan buah,19
+BHN-16,Bubuk agar,Bahan pokok,160

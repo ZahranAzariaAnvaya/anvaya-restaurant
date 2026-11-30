@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="402" height="112" viewBox="0 0 402 112">
+<title>Anvaya Restaurant</title>
+<g transform="translate(12,12) scale(1.9)" id="Monogram Anvaya">
+<rect x="0" y="0" width="46" height="46" rx="13" fill="#E4EFE5" stroke="#B9CDBD"/>
+<path d="M9 31 C13 35 18 37 23 37 C28 37 33 35 37 31 M13 29 L23 11 L33 29 M18 24 H28" fill="none" stroke="#385E4B" stroke-width="2.15" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="23.00" cy="32.00" r="1.4" fill="#A47C48"/>
+</g>
+<text x="119" y="59" font-family="Inter" font-size="42" font-weight="700" text-anchor="start" fill="#223830">Anvaya</text>
+<text x="122" y="88" font-family="Inter" font-size="15" font-weight="700" text-anchor="start" fill="#385E4B">RESTAURANT</text>
+</svg>

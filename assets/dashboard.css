@@ -1,0 +1,169 @@
+/* Main palette and surface style from the Anvaya Figma mockups. */
+:root {
+    --anvaya-ink: #223830;
+    --anvaya-forest: #385e4b;
+    --anvaya-sage: #e2eee3;
+    --anvaya-border: #d6e2d9;
+    --anvaya-muted: #52685e;
+    --anvaya-panel: linear-gradient(150deg, rgba(255, 255, 255, .98), rgba(247, 251, 247, .90));
+    --anvaya-radius: 16px;
+}
+
+.stApp {
+    background: linear-gradient(135deg, #f1f6f2 0%, #e9f2ec 60%, #f7f4eb 100%);
+}
+
+[data-testid="stHeader"] {
+    background: transparent;
+}
+
+[data-testid="stAppDeployButton"] {
+    display: none;
+}
+
+[data-testid="stMainBlockContainer"] {
+    padding: 2.7rem 2rem 2rem;
+    max-width: 1480px;
+}
+
+[data-testid="stSidebar"] {
+    background: var(--anvaya-panel);
+    border-right: 1px solid var(--anvaya-border);
+}
+
+[data-testid="stSidebarUserContent"] {
+    padding: .55rem 1.1rem 1.5rem;
+}
+
+[data-testid="stSidebar"] [data-testid="stImage"] {
+    margin: 0 0 .25rem;
+    border-bottom: 1px solid var(--anvaya-border);
+    padding-bottom: .65rem;
+}
+
+[data-testid="stSidebar"] [role="radiogroup"] {
+    gap: .2rem;
+}
+
+[data-testid="stSidebar"] [data-testid="stRadioOption"] {
+    width: 100%;
+    min-height: 2.55rem;
+    display: flex;
+    align-items: center;
+    padding: .3rem .75rem;
+    border: 1px solid transparent;
+    border-radius: 9px;
+    margin: 0;
+}
+
+[data-testid="stSidebar"] [data-testid="stRadioOption"] > div > div:first-child {
+    display: none;
+}
+
+[data-testid="stSidebar"] [data-testid="stRadioOption"][data-selected="true"] {
+    background: var(--anvaya-sage);
+    border-color: #c8dbce;
+    box-shadow: inset 3px 0 var(--anvaya-forest);
+    font-weight: 650;
+}
+
+[data-testid="stSidebar"] [data-testid="stRadioOption"]:hover {
+    background: #eef4ee;
+}
+
+[data-testid="stSidebar"] [data-testid="stRadioOption"]:focus-within {
+    outline: 2px solid var(--anvaya-forest);
+    outline-offset: 2px;
+}
+
+.st-key-page_header h1 {
+    color: var(--anvaya-ink);
+    font-weight: 730;
+    letter-spacing: -.04em;
+    line-height: 1.16;
+    padding-top: 0;
+    padding-bottom: 0;
+}
+
+.st-key-page_header [data-testid="stCaptionContainer"] p {
+    color: var(--anvaya-muted);
+    font-size: .92rem;
+}
+
+[class*="st-key-panel_"],
+[class*="st-key-kpi_"],
+.st-key-filter_bar {
+    background: var(--anvaya-panel);
+    border-color: var(--anvaya-border);
+    border-radius: var(--anvaya-radius);
+    box-shadow: 0 2px 6px rgba(39, 65, 50, .035);
+}
+
+[class*="st-key-panel_"] h3 {
+    color: var(--anvaya-ink);
+    font-size: 1.16rem;
+    letter-spacing: -.024em;
+    padding-top: 0;
+    padding-bottom: 0;
+}
+
+[class*="st-key-kpi_"] [data-testid="stMetricLabel"] {
+    color: var(--anvaya-forest);
+    font-weight: 620;
+}
+
+[class*="st-key-kpi_"] [data-testid="stMetricValue"] {
+    color: var(--anvaya-ink);
+    font-size: clamp(1.25rem, 1.4vw + .55rem, 1.85rem);
+    font-weight: 730;
+    font-variant-numeric: tabular-nums;
+    letter-spacing: -.045em;
+}
+
+[class*="st-key-kpi_"] [data-testid="stCaptionContainer"] p {
+    font-size: .76rem;
+    line-height: 1.2;
+}
+
+[class*="st-key-kpi_"][class*="_0"]:not(.st-key-kpi_support_0) {
+    background: linear-gradient(120deg, #dceade, #e8f1e8);
+}
+
+[class*="st-key-kpi_support_"] [data-testid="stMetricValue"] {
+    font-size: 1.2rem;
+}
+
+.st-key-panel_insights [data-testid="stColumn"] {
+    background: #eaf3ea;
+    border: 1px solid #deebe0;
+    padding: .65rem .75rem;
+    border-radius: 10px;
+}
+
+[class*="st-key-seat_busy_"] {
+    background: #e1eee3;
+    border-color: #b9cebe;
+}
+
+[class*="st-key-seat_free_"] {
+    background: #f8fbf7;
+    border-style: dashed;
+    border-color: #c9d9ce;
+}
+
+[class*="st-key-seat_"] p {
+    font-size: .85rem;
+}
+
+.st-key-dashboard_footer {
+    border-top: 1px solid var(--anvaya-border);
+    padding-top: .875rem;
+    margin-top: .4rem;
+}
+
+@media (max-width: 800px) {
+    [data-testid="stMainBlockContainer"] {
+        padding: 2.75rem 1rem 1.5rem;
+    }
+}
+

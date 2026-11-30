@@ -1,0 +1,4 @@
+branch_id,branch_name,city,latitude,longitude,opening_time,closing_time,prep_sla_minutes
+CBG-01,Cabang Pusat,Padang,-0.9518,100.3638,10:00,22:00,25
+CBG-02,Cabang Pesisir,Padang,-0.9702,100.3443,10:00,22:00,25
+CBG-03,Cabang Utara,Padang,-0.8938,100.3506,10:00,22:00,25
